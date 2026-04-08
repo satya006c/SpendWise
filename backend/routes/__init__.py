@@ -1,0 +1,1 @@
+from . import auth_routes, transaction_routes, budget_routes, analytics_routes, anomaly_routes, forecast_routes, recommendation_routes, bank_routes
